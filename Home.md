@@ -1,4 +1,4 @@
-Welcome to the dotfiles wiki!
+## New installation
 
 https://www.atlassian.com/git/tutorials/dotfiles
 
